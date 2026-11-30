@@ -7,7 +7,7 @@ import siteMetadata from "../../data/siteMetadata";
 import { motion } from "framer-motion";
 import { useState } from "react";
 
-const dataGallery = Array.from({ length: 62 }, (_, index) => {
+const dataGallery = Array.from({ length: 67 }, (_, index) => {
   const number = String(index + 1).padStart(3, "0");
 
   return {
